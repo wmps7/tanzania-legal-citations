@@ -11,6 +11,10 @@ class CitationTests(unittest.TestCase):
     def test_case(self):
         self.assertEqual(extract("[2025] TZCA 999")[0]["kind"], "neutral_case")
 
+    def test_specialist_division(self):
+        self.assertEqual(extract('[2026] TZHCComD 428')[0]['fields']['court'], 'TZHCComD')
+        self.assertEqual(extract('[2026] TZHCLandD 774')[0]['fields']['court'], 'TZHCLandD')
+
     def test_no_match(self):
         self.assertEqual(extract("No citation here"), [])
 
