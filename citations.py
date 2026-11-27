@@ -12,7 +12,7 @@ PATTERNS = {
         r"(?:\s*,?\s*(?:s\.?|section)\s*(?P<section>\d+[A-Za-z]?(?:\(\w+\))*))?",
         re.IGNORECASE,
     ),
-    "neutral_case": re.compile(r"\[(?P<year>\d{4})\]\s+(?P<court>TZ[A-Z]{2,12})\s+(?P<number>\d+)\b"),
+    "neutral_case": re.compile(r"\[(?P<year>\d{4})\]\s+(?P<court>TZ[A-Za-z]{2,20})\s+(?P<number>\d+)\b"),
     "government_notice": re.compile(r"\b(?:GN|Government Notice)\s*(?:No\.?\s*)?(?P<number>\d+[A-Z]?)\s+of\s+(?P<year>\d{4})\b", re.I),
     "amending_act": re.compile(r"\bAct\s+No\.?\s*(?P<number>\d+)\s+of\s+(?P<year>\d{4})\b", re.I),
 }
